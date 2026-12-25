@@ -1,0 +1,5 @@
+build/
+*.bak
+.DS_Store
+*.xcuserstate
+DerivedData/
